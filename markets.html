@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-black text-white p-4">
+
+<h2 class="text-xl font-bold mb-4">📊 Markets</h2>
+
+<div onclick="openTrade('BTC/USDC')" class="bg-gray-800 p-4 rounded-xl mb-3">
+BTC / USDC <span class="float-right text-red-500">-0.31%</span>
+</div>
+
+<div onclick="openTrade('ETH/USDC')" class="bg-gray-800 p-4 rounded-xl">
+ETH / USDC <span class="float-right text-green-500">+1.12%</span>
+</div>
+
+<script>
+function openTrade(pair){
+  localStorage.setItem('pair', pair);
+  location.href='trade.html';
+}
+</script>
+
+</body>
+</html>

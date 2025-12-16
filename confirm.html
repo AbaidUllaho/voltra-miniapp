@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-black text-white p-4">
+
+<h2 class="text-xl font-bold mb-4">Confirm Trade</h2>
+
+<p>Pair: <b id="pair"></b></p>
+<p>Amount: $<b id="amount"></b></p>
+<p>Win: $<b id="win"></b></p>
+
+<button class="mt-6 w-full bg-green-500 text-black py-3 rounded-xl">
+✅ Confirm
+</button>
+
+<script>
+const pair = localStorage.getItem('pair');
+const amount = localStorage.getItem('amount');
+
+document.getElementById('pair').innerText = pair;
+document.getElementById('amount').innerText = amount;
+document.getElementById('win').innerText = (amount * 1.82).toFixed(2);
+</script>
+
+</body>
+</html>
